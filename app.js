@@ -669,23 +669,39 @@ function mapTmdbMovie(tmdb, credits) {
     };
 }
 
-// Fetch TMDB poster/backdrop for a single hardcoded movie by title search
+// Fetch TMDB poster/backdrop for a single hardcoded movie
 async function enrichHardcodedMovieFromTmdb(apiKey, movie) {
     try {
-        const res = await fetch(
-            `${TMDB_CONFIG.baseUrl}/search/movie?api_key=${apiKey}&query=${encodeURIComponent(movie.title)}&language=en-US&page=1`
-        );
-        if (!res.ok) return;
-        const data = await res.json();
-        const match = (data.results || [])[0];
+        let match = null;
+        
+        // Use TMDB ID if explicitly provided (highest accuracy)
+        if (movie.tmdbId) {
+            const res = await fetch(`${TMDB_CONFIG.baseUrl}/movie/${movie.tmdbId}?api_key=${apiKey}&language=en-US`);
+            if (res.ok) {
+                match = await res.json();
+            }
+        }
+        
+        // Fallback to title search if no ID or ID fetch failed
+        if (!match) {
+            const res = await fetch(
+                `${TMDB_CONFIG.baseUrl}/search/movie?api_key=${apiKey}&query=${encodeURIComponent(movie.title)}&language=en-US&page=1`
+            );
+            if (res.ok) {
+                const data = await res.json();
+                match = (data.results || [])[0];
+            }
+        }
+
         if (!match) return;
+
         if (match.poster_path) {
             movie.poster = `${TMDB_CONFIG.imageBase}${TMDB_CONFIG.posterSize}${match.poster_path}`;
         }
         if (match.backdrop_path) {
             movie.backdrop = `${TMDB_CONFIG.imageBase}/original${match.backdrop_path}`;
         }
-    } catch { /* silently ignore per-movie errors */ }
+    } catch { /* silently ignore errors */ }
 }
 
 // Enrich all hardcoded movies that still use local placeholder images
