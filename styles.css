@@ -1647,12 +1647,14 @@ button {
     /* Collapse Bento Grid to single column on mobile */
     .bento-grid {
         grid-template-columns: 1fr;
+        grid-gap: 12px;
     }
     .bento-card.hero-spotlight {
         grid-column: span 1;
         grid-row: span 1;
         min-height: auto;
         padding: 20px;
+        flex-direction: column;
     }
     .bento-card.stats-dashboard {
         grid-column: span 1;
@@ -1670,9 +1672,13 @@ button {
             "logo actions"
             "search search";
         gap: 12px;
+        padding: 0 16px;
     }
     .logo-area {
         grid-area: logo;
+    }
+    .logo-text h1 {
+        font-size: 18px;
     }
     .search-bar-wrapper {
         grid-area: search;
@@ -1686,44 +1692,125 @@ button {
     }
     .hero-content {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: center;
+        text-align: center;
         gap: 20px;
     }
     .hero-poster-wrapper {
-        width: 150px;
+        width: 140px;
+        margin: 0 auto;
+    }
+    .hero-details {
+        align-items: center;
+    }
+    .hero-badges {
+        justify-content: center;
     }
     .hero-title {
-        font-size: 24px;
+        font-size: 26px;
+    }
+    .hero-release-info {
+        justify-content: center;
+        width: 100%;
     }
     .countdown-widget {
         width: 100%;
         align-self: stretch;
+        align-items: center;
+    }
+    .countdown-timer {
+        justify-content: center;
+    }
+    .hero-actions {
+        width: 100%;
+    }
+    .hero-actions button {
+        flex: 1;
     }
     .filters-section {
         padding: 16px;
+        gap: 20px;
     }
     .filter-group {
         flex-direction: column;
         align-items: flex-start;
-        gap: 8px;
+        gap: 10px;
     }
     .filter-label {
         min-width: auto;
     }
+    
+    /* Horizontal scrolling for filters on mobile */
+    .release-type-tabs, .region-tabs, .language-badges, .platform-badges {
+        width: 100%;
+        overflow-x: auto;
+        padding-bottom: 4px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none; /* Hide scrollbar Firefox */
+    }
+    .release-type-tabs::-webkit-scrollbar, .region-tabs::-webkit-scrollbar, 
+    .language-badges::-webkit-scrollbar, .platform-badges::-webkit-scrollbar {
+        display: none; /* Hide scrollbar Chrome/Safari */
+    }
+    
+    .release-type-tabs .tab-btn, .region-tabs .region-tab-btn, .filter-badge {
+        flex-shrink: 0;
+    }
+
     /* Modal adjustments */
     .modal-info-panel {
         flex-direction: column;
+        align-items: center;
+        text-align: center;
         gap: 16px;
-        margin-top: -80px;
+        margin-top: -60px;
     }
     .modal-poster-wrapper {
-        width: 120px;
+        width: 130px;
+        margin: 0 auto;
+    }
+    .modal-badges {
+        justify-content: center;
     }
     .modal-release-table {
         grid-template-columns: 1fr;
+        width: 100%;
     }
     .modal-title {
-        font-size: 20px;
+        font-size: 22px;
+    }
+    .modal-actions {
+        justify-content: center;
+    }
+    .modal-actions a, .modal-actions button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 540px) {
+    .movie-grid-view, .movie-sub-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+    .card-info {
+        padding: 10px;
+    }
+    .card-title {
+        font-size: 13px;
+    }
+    .card-genre-tags {
+        display: none; /* Hide to save space in 2-column mobile grid */
+    }
+    .card-platform-indicator {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+    .release-date-text {
+        font-size: 9px;
+    }
+    .card-poster-wrapper {
+        aspect-ratio: 2/3.2;
     }
 }
 
@@ -1738,10 +1825,10 @@ button {
         padding: 16px;
     }
     .stats-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
     }
-    .stat-item {
-        padding: 10px;
+    .stat-item:last-child {
+        grid-column: span 2;
     }
     .hero-actions {
         flex-direction: column;
@@ -1753,12 +1840,16 @@ button {
     .feed-toolbar {
         flex-direction: column;
         align-items: flex-start;
+        gap: 12px;
     }
     .toolbar-controls {
         width: 100%;
         justify-content: space-between;
     }
-    .movie-grid-view {
+}
+
+@media (max-width: 360px) {
+    .movie-grid-view, .movie-sub-grid {
         grid-template-columns: 1fr;
     }
 }
