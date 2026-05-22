@@ -1,0 +1,42 @@
+{
+  "C:\\Projects\\movies roo\\app.js": {
+    "mtime": 1779464340.4726527,
+    "ast_hash": "5141471fa6eef956e763fe93e61795a0",
+    "semantic_hash": ""
+  },
+  "C:\\Projects\\movies roo\\index.html": {
+    "mtime": 1779378051.4758463,
+    "ast_hash": "4ea437d48dbd4ab08a2d78c2c855989d",
+    "semantic_hash": ""
+  },
+  "C:\\Projects\\movies roo\\assets\\images\\king_poster.png": {
+    "mtime": 1779361476.3224623,
+    "ast_hash": "0c80be3ab83be7b2180da63131ea2c13",
+    "semantic_hash": "0c80be3ab83be7b2180da63131ea2c13"
+  },
+  "C:\\Projects\\movies roo\\assets\\images\\movie_theater_backdrop.png": {
+    "mtime": 1779361510.9976964,
+    "ast_hash": "895bccf3518a93d72a05cf2fe55dfb61",
+    "semantic_hash": "895bccf3518a93d72a05cf2fe55dfb61"
+  },
+  "C:\\Projects\\movies roo\\assets\\images\\ramayana_poster.png": {
+    "mtime": 1779361439.387206,
+    "ast_hash": "4843298a37959df675c384d9e5aec35f",
+    "semantic_hash": "4843298a37959df675c384d9e5aec35f"
+  },
+  "C:\\Projects\\movies roo\\assets\\images\\toxic_poster.png": {
+    "mtime": 1779361495.1470509,
+    "ast_hash": "75fdfc1f793a67afc82dab2e7a084b03",
+    "semantic_hash": "75fdfc1f793a67afc82dab2e7a084b03"
+  },
+  "C:\\Projects\\movies roo\\.openclaude\\settings.local.json": {
+    "mtime": 1779375979.2430913,
+    "ast_hash": "14794f364e6af6eec3bef466cfa63cdc",
+    "semantic_hash": "14794f364e6af6eec3bef466cfa63cdc"
+  },
+  "C:\\Projects\\movies roo\\CLAUDE.md": {
+    "mtime": 1779377464.442781,
+    "ast_hash": "f9b364aeca93f03617c7521b5045e895",
+    "semantic_hash": ""
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"C:/Projects/movies roo/graphify-out\")",
+      "Bash(rtk read:*)",
+      "Bash(python -c \"import graphify; print\\(''graphify available''\\)\")",
+      "Bash(python -c \":*)",
+      "Bash(rtk ls:*)",
+      "Bash(python graphify-out/.graphify_chunk_01_gen.py)",
+      "Bash(python graphify-out/.graphify_chunk_02_05_gen.py)"
+    ]
+  }
+}

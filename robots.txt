@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/images/movie_theater_backdrop.png
+
+Sitemap: https://cinecal.app/sitemap.xml

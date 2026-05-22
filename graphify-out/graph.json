@@ -1,0 +1,2048 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {
+    "hyperedges": [
+      {
+        "id": "movie_lifecycle_flow",
+        "label": "Movie Display Lifecycle",
+        "nodes": [
+          "movies_database",
+          "filter_system",
+          "card_renderer",
+          "modal_details",
+          "spotlight_hero"
+        ],
+        "relation": "participate_in",
+        "confidence": "INFERRED",
+        "confidence_score": 0.85,
+        "source_file": "app.js"
+      },
+      {
+        "id": "user_interaction_system",
+        "label": "User Interaction System",
+        "nodes": [
+          "watchlist_manager",
+          "filter_system",
+          "modal_details",
+          "spotlight_hero"
+        ],
+        "relation": "participate_in",
+        "confidence": "INFERRED",
+        "confidence_score": 0.85,
+        "source_file": "app.js"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "label": "app.js",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1",
+      "id": "app_js",
+      "community": 1,
+      "norm_label": "app.js"
+    },
+    {
+      "label": "HARDCODED_MOVIES",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L6",
+      "id": "movies_roo_app_hardcoded_movies",
+      "community": 1,
+      "norm_label": "hardcoded_movies"
+    },
+    {
+      "label": "MOVIES_DATABASE",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L503",
+      "id": "movies_roo_app_movies_database",
+      "community": 1,
+      "norm_label": "movies_database"
+    },
+    {
+      "label": "TMDB_CONFIG",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L506",
+      "id": "movies_roo_app_tmdb_config",
+      "community": 1,
+      "norm_label": "tmdb_config"
+    },
+    {
+      "label": "TMDB_GENRES",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L517",
+      "id": "movies_roo_app_tmdb_genres",
+      "community": 1,
+      "norm_label": "tmdb_genres"
+    },
+    {
+      "label": "TMDB_LANG_MAP",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L524",
+      "id": "movies_roo_app_tmdb_lang_map",
+      "community": 1,
+      "norm_label": "tmdb_lang_map"
+    },
+    {
+      "label": "getTmdbApiKey()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L529",
+      "id": "movies_roo_app_gettmdbapikey",
+      "community": 12,
+      "norm_label": "gettmdbapikey()"
+    },
+    {
+      "label": "setTmdbApiKey()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L533",
+      "id": "movies_roo_app_settmdbapikey",
+      "community": 13,
+      "norm_label": "settmdbapikey()"
+    },
+    {
+      "label": "getCachedMovies()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L537",
+      "id": "movies_roo_app_getcachedmovies",
+      "community": 12,
+      "norm_label": "getcachedmovies()"
+    },
+    {
+      "label": "setCachedMovies()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L545",
+      "id": "movies_roo_app_setcachedmovies",
+      "community": 12,
+      "norm_label": "setcachedmovies()"
+    },
+    {
+      "label": "fetchTmdbMovies()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L550",
+      "id": "movies_roo_app_fetchtmdbmovies",
+      "community": 12,
+      "norm_label": "fetchtmdbmovies()"
+    },
+    {
+      "label": "fetchTmdbCredits()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L575",
+      "id": "movies_roo_app_fetchtmdbcredits",
+      "community": 1,
+      "norm_label": "fetchtmdbcredits()"
+    },
+    {
+      "label": "mapTmdbMovie()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L586",
+      "id": "movies_roo_app_maptmdbmovie",
+      "community": 1,
+      "norm_label": "maptmdbmovie()"
+    },
+    {
+      "label": "fetchMoviesWithCache()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L620",
+      "id": "movies_roo_app_fetchmovieswithcache",
+      "community": 12,
+      "norm_label": "fetchmovieswithcache()"
+    },
+    {
+      "label": "mergeMovieData()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L643",
+      "id": "movies_roo_app_mergemoviedata",
+      "community": 1,
+      "norm_label": "mergemoviedata()"
+    },
+    {
+      "label": "showApiKeyPrompt()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L651",
+      "id": "movies_roo_app_showapikeyprompt",
+      "community": 1,
+      "norm_label": "showapikeyprompt()"
+    },
+    {
+      "label": "hideApiKeyPrompt()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L656",
+      "id": "movies_roo_app_hideapikeyprompt",
+      "community": 13,
+      "norm_label": "hideapikeyprompt()"
+    },
+    {
+      "label": "submitApiKey()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L661",
+      "id": "movies_roo_app_submitapikey",
+      "community": 13,
+      "norm_label": "submitapikey()"
+    },
+    {
+      "label": "currentFilters",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L677",
+      "id": "movies_roo_app_currentfilters",
+      "community": 1,
+      "norm_label": "currentfilters"
+    },
+    {
+      "label": "activeWatchlist",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L685",
+      "id": "movies_roo_app_activewatchlist",
+      "community": 1,
+      "norm_label": "activewatchlist"
+    },
+    {
+      "label": "OTT_PLATFORMS",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L690",
+      "id": "movies_roo_app_ott_platforms",
+      "community": 1,
+      "norm_label": "ott_platforms"
+    },
+    {
+      "label": "LANGUAGES",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L700",
+      "id": "movies_roo_app_languages",
+      "community": 1,
+      "norm_label": "languages"
+    },
+    {
+      "label": "PLATFORM_COLORS",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L702",
+      "id": "movies_roo_app_platform_colors",
+      "community": 1,
+      "norm_label": "platform_colors"
+    },
+    {
+      "label": "initialSpotlight",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L736",
+      "id": "movies_roo_app_initialspotlight",
+      "community": 1,
+      "norm_label": "initialspotlight"
+    },
+    {
+      "label": "initWatchlist()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L749",
+      "id": "movies_roo_app_initwatchlist",
+      "community": 5,
+      "norm_label": "initwatchlist()"
+    },
+    {
+      "label": "updateWatchlistUI()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L761",
+      "id": "movies_roo_app_updatewatchlistui",
+      "community": 5,
+      "norm_label": "updatewatchlistui()"
+    },
+    {
+      "label": "toggleWatchlist()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L831",
+      "id": "movies_roo_app_togglewatchlist",
+      "community": 5,
+      "norm_label": "togglewatchlist()"
+    },
+    {
+      "label": "initDailyDates()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L867",
+      "id": "movies_roo_app_initdailydates",
+      "community": 3,
+      "norm_label": "initdailydates()"
+    },
+    {
+      "label": "checkMidnightRollover()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L884",
+      "id": "movies_roo_app_checkmidnightrollover",
+      "community": 3,
+      "norm_label": "checkmidnightrollover()"
+    },
+    {
+      "label": "getActiveReleaseDate()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L903",
+      "id": "movies_roo_app_getactivereleasedate",
+      "community": 2,
+      "norm_label": "getactivereleasedate()"
+    },
+    {
+      "label": "selectDynamicSpotlight()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L917",
+      "id": "movies_roo_app_selectdynamicspotlight",
+      "community": 1,
+      "norm_label": "selectdynamicspotlight()"
+    },
+    {
+      "label": "getDaysDiff()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L960",
+      "id": "movies_roo_app_getdaysdiff",
+      "community": 2,
+      "norm_label": "getdaysdiff()"
+    },
+    {
+      "label": "getMovieStatusText()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L970",
+      "id": "movies_roo_app_getmoviestatustext",
+      "community": 2,
+      "norm_label": "getmoviestatustext()"
+    },
+    {
+      "label": "getPrimaryReleaseDate()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L993",
+      "id": "movies_roo_app_getprimaryreleasedate",
+      "community": 2,
+      "norm_label": "getprimaryreleasedate()"
+    },
+    {
+      "label": "getPrimaryReleaseDateObj()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1000",
+      "id": "movies_roo_app_getprimaryreleasedateobj",
+      "community": 2,
+      "norm_label": "getprimaryreleasedateobj()"
+    },
+    {
+      "label": "getRelativeDateText()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1004",
+      "id": "movies_roo_app_getrelativedatetext",
+      "community": 2,
+      "norm_label": "getrelativedatetext()"
+    },
+    {
+      "label": "formatDateString()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1025",
+      "id": "movies_roo_app_formatdatestring",
+      "community": 3,
+      "norm_label": "formatdatestring()"
+    },
+    {
+      "label": "initFilterBadges()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1040",
+      "id": "movies_roo_app_initfilterbadges",
+      "community": 1,
+      "norm_label": "initfilterbadges()"
+    },
+    {
+      "label": "setSpotlight()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1062",
+      "id": "movies_roo_app_setspotlight",
+      "community": 3,
+      "norm_label": "setspotlight()"
+    },
+    {
+      "label": "restoreCountdownHTML()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1113",
+      "id": "movies_roo_app_restorecountdownhtml",
+      "community": 2,
+      "norm_label": "restorecountdownhtml()"
+    },
+    {
+      "label": "getBannerHTML()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1137",
+      "id": "movies_roo_app_getbannerhtml",
+      "community": 2,
+      "norm_label": "getbannerhtml()"
+    },
+    {
+      "label": "startHeroCountdown()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1181",
+      "id": "movies_roo_app_startherocountdown",
+      "community": 2,
+      "norm_label": "startherocountdown()"
+    },
+    {
+      "label": "filterAndRender()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1248",
+      "id": "movies_roo_app_filterandrender",
+      "community": 3,
+      "norm_label": "filterandrender()"
+    },
+    {
+      "label": "updateBentoDashboard()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1356",
+      "id": "movies_roo_app_updatebentodashboard",
+      "community": 3,
+      "norm_label": "updatebentodashboard()"
+    },
+    {
+      "label": "generateCardsHTML()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1471",
+      "id": "movies_roo_app_generatecardshtml",
+      "community": 3,
+      "norm_label": "generatecardshtml()"
+    },
+    {
+      "label": "renderGridView()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1538",
+      "id": "movies_roo_app_rendergridview",
+      "community": 3,
+      "norm_label": "rendergridview()"
+    },
+    {
+      "label": "getPlatformClass()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1653",
+      "id": "movies_roo_app_getplatformclass",
+      "community": 1,
+      "norm_label": "getplatformclass()"
+    },
+    {
+      "label": "openModal()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1662",
+      "id": "movies_roo_app_openmodal",
+      "community": 3,
+      "norm_label": "openmodal()"
+    },
+    {
+      "label": "closeModal()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1780",
+      "id": "movies_roo_app_closemodal",
+      "community": 1,
+      "norm_label": "closemodal()"
+    },
+    {
+      "label": "setupEventListeners()",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "L1791",
+      "id": "movies_roo_app_setupeventlisteners",
+      "community": 1,
+      "norm_label": "setupeventlisteners()"
+    },
+    {
+      "label": "settings.local.json",
+      "file_type": "code",
+      "source_file": ".openclaude/settings.local.json",
+      "source_location": "L1",
+      "id": "openclaude_settings_local_json",
+      "community": 6,
+      "norm_label": "settings.local.json"
+    },
+    {
+      "label": "permissions",
+      "file_type": "code",
+      "source_file": ".openclaude/settings.local.json",
+      "source_location": "L2",
+      "id": "openclaude_settings_local_permissions",
+      "community": 6,
+      "norm_label": "permissions"
+    },
+    {
+      "label": "allow",
+      "file_type": "code",
+      "source_file": ".openclaude/settings.local.json",
+      "source_location": "L3",
+      "id": "openclaude_settings_local_permissions_allow",
+      "community": 6,
+      "norm_label": "allow"
+    },
+    {
+      "label": "CLAUDE.md",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "id": "claude_md",
+      "community": 4,
+      "norm_label": "claude.md"
+    },
+    {
+      "label": "CLAUDE.md",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "id": "movies_roo_claude_claude_md",
+      "community": 4,
+      "norm_label": "claude.md"
+    },
+    {
+      "label": "Project",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L5",
+      "id": "movies_roo_claude_project",
+      "community": 4,
+      "norm_label": "project"
+    },
+    {
+      "label": "Architecture",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L9",
+      "id": "movies_roo_claude_architecture",
+      "community": 4,
+      "norm_label": "architecture"
+    },
+    {
+      "label": "Key Data Flow",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L17",
+      "id": "movies_roo_claude_key_data_flow",
+      "community": 4,
+      "norm_label": "key data flow"
+    },
+    {
+      "label": "Movie Data Model",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L24",
+      "id": "movies_roo_claude_movie_data_model",
+      "community": 4,
+      "norm_label": "movie data model"
+    },
+    {
+      "label": "Assets",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L28",
+      "id": "movies_roo_claude_assets",
+      "community": 4,
+      "norm_label": "assets"
+    },
+    {
+      "label": "OTT Platforms",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L32",
+      "id": "movies_roo_claude_ott_platforms",
+      "community": 4,
+      "norm_label": "ott platforms"
+    },
+    {
+      "label": "CineCal Application",
+      "file_type": "document",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "cinecal application",
+      "id": "cinecal_app"
+    },
+    {
+      "label": "CineCal Core Logic",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "cinecal core logic",
+      "id": "cinecal_app_js"
+    },
+    {
+      "label": "Movies Database",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "movies database",
+      "id": "movies_database"
+    },
+    {
+      "label": "Filter & Search System",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "1067",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "filter & search system",
+      "id": "filter_system"
+    },
+    {
+      "label": "Watchlist Manager",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "568",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "watchlist manager",
+      "id": "watchlist_manager"
+    },
+    {
+      "label": "Spotlight Hero Card",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "881",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "spotlight hero card",
+      "id": "spotlight_hero"
+    },
+    {
+      "label": "Countdown Timer",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "1000",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "countdown timer",
+      "id": "countdown_timer"
+    },
+    {
+      "label": "Movie Details Modal",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "1481",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "movie details modal",
+      "id": "modal_details"
+    },
+    {
+      "label": "OTT Platform Config",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "521",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "ott platform config",
+      "id": "ott_platforms"
+    },
+    {
+      "label": "Bento Grid Dashboard",
+      "file_type": "document",
+      "source_file": "index.html",
+      "source_location": "54",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "bento grid dashboard",
+      "id": "bento_grid_layout"
+    },
+    {
+      "label": "Release Calendar Concept",
+      "file_type": "rationale",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "release calendar concept",
+      "id": "release_calendar_concept"
+    },
+    {
+      "label": "Global State Variables",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "503",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "global state variables",
+      "id": "global_state"
+    },
+    {
+      "label": "Midnight Rollover Handler",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "703",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "midnight rollover handler",
+      "id": "midnight_rollover"
+    },
+    {
+      "label": "Movie Card Renderer",
+      "file_type": "code",
+      "source_file": "app.js",
+      "source_location": "1290",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "movie card renderer",
+      "id": "card_renderer"
+    },
+    {
+      "label": "Local Settings Config",
+      "file_type": "code",
+      "source_file": ".openclaude/settings.local.json",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 11,
+      "norm_label": "local settings config",
+      "id": "settings_local"
+    },
+    {
+      "label": "The Boroughs Poster Image",
+      "file_type": "image",
+      "source_file": "assets/images/king_poster.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 8,
+      "norm_label": "the boroughs poster image",
+      "id": "king_poster_img"
+    },
+    {
+      "label": "The Boroughs Movie",
+      "file_type": "rationale",
+      "source_file": "app.js",
+      "source_location": "28",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 8,
+      "norm_label": "the boroughs movie",
+      "id": "the_boroughs_movie"
+    },
+    {
+      "label": "Movie Theater Backdrop Image",
+      "file_type": "image",
+      "source_file": "assets/images/movie_theater_backdrop.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 10,
+      "norm_label": "movie theater backdrop image",
+      "id": "theater_backdrop_img"
+    },
+    {
+      "label": "Cinema Visual Theme",
+      "file_type": "rationale",
+      "source_file": "index.html",
+      "source_location": "58",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 10,
+      "norm_label": "cinema visual theme",
+      "id": "visual_theme_cinema"
+    },
+    {
+      "label": "Ramayana Part 1 Poster Image",
+      "file_type": "image",
+      "source_file": "assets/images/ramayana_poster.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 9,
+      "norm_label": "ramayana part 1 poster image",
+      "id": "ramayana_poster_img"
+    },
+    {
+      "label": "Ramayana Part 1 Movie",
+      "file_type": "rationale",
+      "source_file": "app.js",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 9,
+      "norm_label": "ramayana part 1 movie",
+      "id": "ramayana_movie"
+    },
+    {
+      "label": "Drishyam 3 / Toxic Poster Image",
+      "file_type": "image",
+      "source_file": "assets/images/toxic_poster.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 7,
+      "norm_label": "drishyam 3 / toxic poster image",
+      "id": "toxic_poster_img"
+    },
+    {
+      "label": "Drishyam 3 Movie",
+      "file_type": "rationale",
+      "source_file": "app.js",
+      "source_location": "8",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 7,
+      "norm_label": "drishyam 3 movie",
+      "id": "drishyam3_movie"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_hardcoded_movies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_movies_database"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L506",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_tmdb_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L517",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_tmdb_genres",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L524",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_tmdb_lang_map",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L529",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_gettmdbapikey",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L533",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_settmdbapikey",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L537",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_getcachedmovies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L545",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_setcachedmovies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L550",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_fetchtmdbmovies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L575",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_fetchtmdbcredits",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L586",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_maptmdbmovie",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L620",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_fetchmovieswithcache",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L643",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_mergemoviedata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L651",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_showapikeyprompt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L656",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_hideapikeyprompt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L661",
+      "weight": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_submitapikey",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L508",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_currentfilters"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L516",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_activewatchlist"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L521",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_ott_platforms"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L531",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_languages"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L533",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_platform_colors"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L555",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_initialspotlight"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L568",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_initwatchlist"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L580",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_updatewatchlistui"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L650",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_togglewatchlist"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L686",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_initdailydates"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L703",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_checkmidnightrollover"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L722",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_getactivereleasedate"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L736",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_selectdynamicspotlight"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L779",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_getdaysdiff"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L789",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_getmoviestatustext"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L812",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_getprimaryreleasedate"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L819",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_getprimaryreleasedateobj"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L823",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_getrelativedatetext"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L844",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_formatdatestring"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L859",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_initfilterbadges"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L881",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_setspotlight"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L932",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_restorecountdownhtml"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L956",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_getbannerhtml"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1000",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_startherocountdown"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1067",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_filterandrender"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1175",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_updatebentodashboard"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1290",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_generatecardshtml"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1357",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_rendergridview"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1472",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_getplatformclass"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1481",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_openmodal"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1599",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_closemodal"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1610",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_js",
+      "target": "movies_roo_app_setupeventlisteners"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L621",
+      "weight": 1.0,
+      "source": "movies_roo_app_fetchmovieswithcache",
+      "target": "movies_roo_app_gettmdbapikey",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L666",
+      "weight": 1.0,
+      "source": "movies_roo_app_submitapikey",
+      "target": "movies_roo_app_settmdbapikey",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L624",
+      "weight": 1.0,
+      "source": "movies_roo_app_fetchmovieswithcache",
+      "target": "movies_roo_app_getcachedmovies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L638",
+      "weight": 1.0,
+      "source": "movies_roo_app_fetchmovieswithcache",
+      "target": "movies_roo_app_setcachedmovies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L628",
+      "weight": 1.0,
+      "source": "movies_roo_app_fetchmovieswithcache",
+      "target": "movies_roo_app_fetchtmdbmovies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L667",
+      "weight": 1.0,
+      "source": "movies_roo_app_submitapikey",
+      "target": "movies_roo_app_hideapikeyprompt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L577",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_initwatchlist",
+      "target": "movies_roo_app_updatewatchlistui"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L657",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_togglewatchlist",
+      "target": "movies_roo_app_updatewatchlistui"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L713",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_checkmidnightrollover",
+      "target": "movies_roo_app_initdailydates"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L714",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_checkmidnightrollover",
+      "target": "movies_roo_app_filterandrender"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L717",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_checkmidnightrollover",
+      "target": "movies_roo_app_setspotlight"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L790",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_getmoviestatustext",
+      "target": "movies_roo_app_getactivereleasedate"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L813",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_getprimaryreleasedate",
+      "target": "movies_roo_app_getactivereleasedate"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L791",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_getmoviestatustext",
+      "target": "movies_roo_app_getdaysdiff"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L829",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_getrelativedatetext",
+      "target": "movies_roo_app_getdaysdiff"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L985",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_getbannerhtml",
+      "target": "movies_roo_app_getdaysdiff"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1015",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_startherocountdown",
+      "target": "movies_roo_app_getdaysdiff"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1493",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_openmodal",
+      "target": "movies_roo_app_getdaysdiff"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L820",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_getprimaryreleasedateobj",
+      "target": "movies_roo_app_getprimaryreleasedate"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1007",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_startherocountdown",
+      "target": "movies_roo_app_getprimaryreleasedateobj"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L891",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_setspotlight",
+      "target": "movies_roo_app_formatdatestring"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1487",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_openmodal",
+      "target": "movies_roo_app_formatdatestring"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L929",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_setspotlight",
+      "target": "movies_roo_app_startherocountdown"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1031",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_startherocountdown",
+      "target": "movies_roo_app_restorecountdownhtml"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1019",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_startherocountdown",
+      "target": "movies_roo_app_getbannerhtml"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1144",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_filterandrender",
+      "target": "movies_roo_app_updatebentodashboard"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1172",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_filterandrender",
+      "target": "movies_roo_app_rendergridview"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app.js",
+      "source_location": "L1362",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "movies_roo_app_rendergridview",
+      "target": "movies_roo_app_generatecardshtml"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".openclaude/settings.local.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "openclaude_settings_local_json",
+      "target": "openclaude_settings_local_permissions"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".openclaude/settings.local.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "openclaude_settings_local_permissions",
+      "target": "openclaude_settings_local_permissions_allow"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "claude_md",
+      "target": "movies_roo_claude_claude_md",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "movies_roo_claude_claude_md",
+      "target": "movies_roo_claude_project",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "movies_roo_claude_claude_md",
+      "target": "movies_roo_claude_architecture",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "movies_roo_claude_claude_md",
+      "target": "movies_roo_claude_key_data_flow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "movies_roo_claude_claude_md",
+      "target": "movies_roo_claude_movie_data_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "movies_roo_claude_claude_md",
+      "target": "movies_roo_claude_assets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "movies_roo_claude_claude_md",
+      "target": "movies_roo_claude_ott_platforms",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": "293",
+      "weight": 1.0,
+      "source": "cinecal_app_js",
+      "target": "cinecal_app"
+    },
+    {
+      "relation": "part_of",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": "54",
+      "weight": 1.0,
+      "source": "bento_grid_layout",
+      "target": "cinecal_app"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "index.html",
+      "source_location": "7",
+      "weight": 1.0,
+      "source": "release_calendar_concept",
+      "target": "cinecal_app"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "6",
+      "weight": 1.0,
+      "source": "cinecal_app_js",
+      "target": "movies_database"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "1069",
+      "weight": 1.0,
+      "source": "filter_system",
+      "target": "movies_database"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "881",
+      "weight": 1.0,
+      "source": "spotlight_hero",
+      "target": "movies_database"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "607",
+      "weight": 1.0,
+      "source": "watchlist_manager",
+      "target": "movies_database"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "1481",
+      "weight": 1.0,
+      "source": "modal_details",
+      "target": "movies_database"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "1290",
+      "weight": 1.0,
+      "source": "card_renderer",
+      "target": "movies_database"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "18",
+      "weight": 1.0,
+      "source": "movies_database",
+      "target": "ott_platforms"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "1172",
+      "weight": 1.0,
+      "source": "card_renderer",
+      "target": "filter_system"
+    },
+    {
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "508",
+      "weight": 1.0,
+      "source": "global_state",
+      "target": "filter_system"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "714",
+      "weight": 1.0,
+      "source": "midnight_rollover",
+      "target": "filter_system"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "906",
+      "weight": 1.0,
+      "source": "spotlight_hero",
+      "target": "watchlist_manager"
+    },
+    {
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "516",
+      "weight": 1.0,
+      "source": "global_state",
+      "target": "watchlist_manager"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "1587",
+      "weight": 1.0,
+      "source": "modal_details",
+      "target": "watchlist_manager"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "929",
+      "weight": 1.0,
+      "source": "countdown_timer",
+      "target": "spotlight_hero"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": "57",
+      "weight": 1.0,
+      "source": "bento_grid_layout",
+      "target": "spotlight_hero"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "716",
+      "weight": 1.0,
+      "source": "midnight_rollover",
+      "target": "spotlight_hero"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "1593",
+      "weight": 1.0,
+      "source": "modal_details",
+      "target": "spotlight_hero"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "39",
+      "weight": 1.0,
+      "source": "king_poster_img",
+      "target": "the_boroughs_movie"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "index.html",
+      "source_location": "58",
+      "weight": 1.0,
+      "source": "theater_backdrop_img",
+      "target": "visual_theme_cinema"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "58",
+      "weight": 1.0,
+      "source": "ramayana_poster_img",
+      "target": "ramayana_movie"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "20",
+      "weight": 1.0,
+      "source": "toxic_poster_img",
+      "target": "drishyam3_movie"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "movie_lifecycle_flow",
+      "label": "Movie Display Lifecycle",
+      "nodes": [
+        "movies_database",
+        "filter_system",
+        "card_renderer",
+        "modal_details",
+        "spotlight_hero"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "app.js"
+    },
+    {
+      "id": "user_interaction_system",
+      "label": "User Interaction System",
+      "nodes": [
+        "watchlist_manager",
+        "filter_system",
+        "modal_details",
+        "spotlight_hero"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "app.js"
+    }
+  ]
+}

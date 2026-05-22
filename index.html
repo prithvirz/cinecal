@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ── Primary Meta ───────────────────────────────────────────────── -->
+    <title>CineCal – Indian Movies & OTT Release Calendar 2026</title>
+    <meta name="description" content="Track upcoming Indian movies, theatrical releases, and OTT streaming dates across Netflix, Prime Video, Hotstar & more. Live countdowns and personalised watchlist.">
+    <meta name="keywords" content="Indian movies 2026, OTT release dates, Bollywood calendar, Netflix India, Prime Video India, upcoming movies">
+    <meta name="author" content="CineCal">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://cinecal.app/">
+
+    <!-- ── Theme / PWA ─────────────────────────────────────────────────── -->
+    <meta name="theme-color" content="#7c3aed">
+    <meta name="color-scheme" content="dark">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="CineCal">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- ── Favicon & Icons ────────────────────────────────────────────── -->
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/images/icon-192.png">
+    <link rel="apple-touch-icon" href="assets/images/icon-192.png">
+
+    <!-- ── Open Graph (WhatsApp / Facebook / LinkedIn previews) ─────── -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="CineCal">
+    <meta property="og:url" content="https://cinecal.app/">
+    <meta property="og:title" content="CineCal – Indian Movies & OTT Release Calendar">
+    <meta property="og:description" content="Track upcoming Indian movies, theatrical releases, and OTT streaming dates with live countdowns. Netflix, Prime Video, Hotstar & more.">
+    <meta property="og:image" content="https://cinecal.app/assets/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="CineCal – Indian Cinema Tracker">
+    <meta property="og:locale" content="en_IN">
+
+    <!-- ── Twitter / X Card ───────────────────────────────────────────── -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@CineCalApp">
+    <meta name="twitter:title" content="CineCal – Indian Movies & OTT Release Calendar">
+    <meta name="twitter:description" content="Track upcoming Indian movies and OTT streaming dates with live countdowns across Netflix, Prime Video, Hotstar & more.">
+    <meta name="twitter:image" content="https://cinecal.app/assets/images/og-image.png">
+    <meta name="twitter:image:alt" content="CineCal – Indian Cinema Tracker">
+
+    <!-- ── Performance: Preconnects ─────────────────────────────────── -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://image.tmdb.org" crossorigin>
+    <link rel="dns-prefetch" href="https://api.themoviedb.org">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+
+    <!-- ── Fonts (non-render-blocking) ──────────────────────────────── -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+
+    <!-- ── FontAwesome Icons ─────────────────────────────────────────── -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- ── Stylesheet ───────────────────────────────────────────────── -->
+    <link rel="stylesheet" href="styles.css?v=2.0.0">
+</head>
+<body>
+    <!-- Skip to main content (keyboard accessibility) -->
+    <a href="#movie-grid" class="skip-to-content">Skip to content</a>
+    <!-- Ambient Background Radial Glows (Neuform.ai style) -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Main Navigation Header (Shadcn inspired) -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area" id="logo-refresh">
+                <i class="fa-solid fa-calendar-days logo-icon"></i>
+                <div class="logo-text">
+                    <h1>CineCal</h1>
+                    <span>Indian Cinema Tracker</span>
+                </div>
+            </div>
+            
+            <div class="search-bar-wrapper">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="search-input" placeholder="Search movies, cast, directors, genres...">
+                <button id="clear-search" class="clear-search-btn" title="Clear Search"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+
+            <div class="header-actions">
+                <button id="watchlist-toggle-btn" class="outline-btn watchlist-trigger">
+                    <i class="fa-regular fa-bookmark" aria-hidden="true"></i>
+                    <span>Watchlist</span>
+                    <span id="watchlist-count" class="badge">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Workspace Container -->
+    <main class="content-container">
+
+        <!-- Bento Grid Dashboard Section (Neuform.ai & 21st.dev style) -->
+        <section class="bento-grid">
+            
+            <!-- Bento Box 1: Large Spotlight Hero Card (2/3 width, spans 2 rows) -->
+            <div class="bento-card hero-spotlight" id="hero-spotlight">
+                <div class="hero-backdrop" style="background-image: linear-gradient(to right, rgba(9, 9, 11, 0.95) 45%, rgba(9, 9, 11, 0.4) 100%), url('assets/images/movie_theater_backdrop.png');"></div>
+                
+                <div class="hero-content">
+                    <div class="hero-poster-wrapper">
+                        <img id="hero-poster" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'300' height%3D'450' viewBox%3D'0 0 300 450'%3E%3Crect width%3D'300' height%3D'450' fill%3D'%2318181b'%2F%3E%3C%2Fsvg%3E" alt="Movie Poster" class="hero-poster skeleton" fetchpriority="high">
+                        <div class="hero-poster-glow"></div>
+                    </div>
+
+                    <div class="hero-details">
+                        <div class="hero-badges skeleton" style="display: inline-block; width: 280px; height: 22px; border-radius: 4px;">
+                            <span class="spotlight-tag" style="visibility: hidden;"><i class="fa-solid fa-fire"></i> Most Anticipated</span>
+                            <span class="type-tag theatrical-tag" style="visibility: hidden;">Theatrical First</span>
+                            <span class="language-tag" style="visibility: hidden;">Hindi • Telugu • Tamil</span>
+                        </div>
+
+                        <h2 id="hero-title" class="hero-title skeleton" style="display: inline-block; width: 320px; height: 32px; border-radius: 4px; margin-top: 12px; margin-bottom: 12px;"></h2>
+                        
+                        <div class="hero-release-info">
+                            <div class="release-item">
+                                <span class="info-label">Theaters</span>
+                                <span class="info-val skeleton" id="hero-theatrical-date" style="display: inline-block; width: 100px; height: 16px; border-radius: 4px;"></span>
+                            </div>
+                            <div class="release-item">
+                                <span class="info-label">OTT Streaming</span>
+                                <span class="info-val skeleton" id="hero-ott-date" style="display: inline-block; width: 140px; height: 16px; border-radius: 4px;"></span>
+                            </div>
+                        </div>
+
+                        <!-- Countdown Widget -->
+                        <div class="countdown-widget">
+                            <div class="countdown-header skeleton" style="display: inline-block; width: 180px; height: 14px; border-radius: 4px; margin-bottom: 8px;">Releasing in Theaters</div>
+                            <div class="countdown-timer" id="hero-countdown">
+                                <div class="time-block skeleton" style="width: 55px; height: 50px; border-radius: 6px;"></div>
+                                <div class="time-separator" style="opacity: 0.2;">:</div>
+                                <div class="time-block skeleton" style="width: 55px; height: 50px; border-radius: 6px;"></div>
+                                <div class="time-separator" style="opacity: 0.2;">:</div>
+                                <div class="time-block skeleton" style="width: 55px; height: 50px; border-radius: 6px;"></div>
+                                <div class="time-separator" style="opacity: 0.2;">:</div>
+                                <div class="time-block skeleton" style="width: 55px; height: 50px; border-radius: 6px;"></div>
+                            </div>
+                        </div>
+
+                        <p id="hero-synopsis" class="hero-synopsis skeleton" style="display: block; width: 100%; height: 60px; border-radius: 4px; margin-top: 16px; margin-bottom: 16px;"></p>
+
+                        <div class="hero-meta">
+                            <div><strong>Cast:</strong> <span id="hero-cast" class="skeleton" style="display: inline-block; width: 260px; height: 14px; border-radius: 4px;"></span></div>
+                            <div style="margin-top: 6px;"><strong>Director:</strong> <span id="hero-director" class="skeleton" style="display: inline-block; width: 140px; height: 14px; border-radius: 4px;"></span></div>
+                        </div>
+
+                        <div class="hero-actions">
+                            <button id="hero-details-btn" class="shimmer-btn">
+                                <i class="fa-solid fa-circle-info"></i> View Full Details
+                            </button>
+                            <button id="hero-watchlist-btn" class="outline-btn">
+                                <i class="fa-regular fa-bookmark"></i> Add to Watchlist
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bento Box 2: Stats Summary Card (1/3 width, row 1) -->
+            <div class="bento-card stats-dashboard">
+                <h3 class="bento-card-title"><i class="fa-solid fa-chart-simple"></i> Today's Summary</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-value" id="stats-total-movies">-</span>
+                        <span class="stat-label">Releases Today</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="stats-month-releases">-</span>
+                        <span class="stat-label">Releases This Week</span>
+                    </div>
+                    <div class="stat-item active-watchlist-stat">
+                        <span class="stat-value text-glow-violet" id="stats-watchlist-count">0</span>
+                        <span class="stat-label">My Watchlist</span>
+                    </div>
+                </div>
+                <div class="current-date-badge">
+                    <i class="fa-regular fa-clock"></i> Today is: <strong id="current-context-date">Loading...</strong>
+                </div>
+            </div>
+
+            <!-- Bento Box 3: Platform Distribution Card (1/3 width, row 2) -->
+            <div class="bento-card platform-distribution">
+                <h3 class="bento-card-title"><i class="fa-solid fa-tv"></i> Platform Release Share</h3>
+                <div class="distribution-list" id="distribution-container">
+                    <!-- Progress bars loaded dynamically in app.js -->
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Filters Section (Shadcn style toolbar) -->
+        <section class="filters-section">
+            <!-- Filter Group: Release Type (Tab Style) -->
+            <div class="filter-group">
+                <label class="filter-label"><i class="fa-solid fa-layer-group"></i> Release Type</label>
+                <div class="release-type-tabs">
+                    <button class="tab-btn active" data-type="all">All Releases</button>
+                    <button class="tab-btn" data-type="theatrical"><i class="fa-solid fa-ticket"></i> Theatrical</button>
+                    <button class="tab-btn" data-type="ott"><i class="fa-solid fa-tv"></i> OTT Streaming</button>
+                </div>
+            </div>
+
+            <!-- Filter Group: Origin Region (Tab Style) -->
+            <div class="filter-group">
+                <label class="filter-label"><i class="fa-solid fa-earth-americas"></i> Origin Region</label>
+                <div class="region-tabs">
+                    <button class="region-tab-btn active" data-region="all">All Regions</button>
+                    <button class="region-tab-btn" data-region="indian">Indian Cinema</button>
+                    <button class="region-tab-btn" data-region="international">International</button>
+                </div>
+            </div>
+
+            <!-- Filter Group: Languages (Checkbox/Badge Style) -->
+            <div class="filter-group">
+                <label class="filter-label"><i class="fa-solid fa-language"></i> Languages</label>
+                <div class="language-badges" id="language-filter-container">
+                    <!-- Loaded dynamically in app.js -->
+                </div>
+            </div>
+
+            <!-- Filter Group: Platforms (Badge Style for OTT) -->
+            <div class="filter-group hide-on-theatrical" id="platform-filter-group">
+                <label class="filter-label"><i class="fa-solid fa-play"></i> OTT Channels</label>
+                <div class="platform-badges" id="platform-filter-container">
+                    <!-- Loaded dynamically in app.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content Feed Toolbar (Shadcn styled) -->
+        <div class="feed-toolbar">
+            <div class="feed-info">
+                <h3 id="feed-header-title">Releasing Today</h3>
+                <span id="results-count">Showing 4 Movies</span>
+            </div>
+            
+            <div class="toolbar-controls">
+                <!-- Sorting Dropdown -->
+                <div class="sort-wrapper">
+                    <label for="sort-select">Sort:</label>
+                    <select id="sort-select" class="glass-select">
+                        <option value="hype" selected>Hype Index (Popularity)</option>
+                        <option value="alphabetical">Movie Title (A-Z)</option>
+                        <option value="date-asc">Release Date (Earliest First)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Movie List / Feed Container -->
+        <!-- Grid View (Default) -->
+        <section id="movie-grid" class="movie-grid-view">
+            <!-- Pre-rendered skeletons to prevent CLS before JS load -->
+            <div class="movie-card skeleton-card">
+                <div class="card-poster-wrapper skeleton" style="aspect-ratio: 2/3; height: 380px; width: 100%;"></div>
+                <div class="card-info" style="margin-top: 12px;">
+                    <div class="card-title-group">
+                        <div class="skeleton" style="width: 70%; height: 18px; margin-bottom: 8px;"></div>
+                        <div class="skeleton" style="width: 40%; height: 12px;"></div>
+                    </div>
+                    <div class="card-platform-indicator skeleton" style="width: 50%; height: 14px; margin-top: 8px;"></div>
+                </div>
+            </div>
+            <div class="movie-card skeleton-card">
+                <div class="card-poster-wrapper skeleton" style="aspect-ratio: 2/3; height: 380px; width: 100%;"></div>
+                <div class="card-info" style="margin-top: 12px;">
+                    <div class="card-title-group">
+                        <div class="skeleton" style="width: 75%; height: 18px; margin-bottom: 8px;"></div>
+                        <div class="skeleton" style="width: 45%; height: 12px;"></div>
+                    </div>
+                    <div class="card-platform-indicator skeleton" style="width: 45%; height: 14px; margin-top: 8px;"></div>
+                </div>
+            </div>
+            <div class="movie-card skeleton-card">
+                <div class="card-poster-wrapper skeleton" style="aspect-ratio: 2/3; height: 380px; width: 100%;"></div>
+                <div class="card-info" style="margin-top: 12px;">
+                    <div class="card-title-group">
+                        <div class="skeleton" style="width: 65%; height: 18px; margin-bottom: 8px;"></div>
+                        <div class="skeleton" style="width: 35%; height: 12px;"></div>
+                    </div>
+                    <div class="card-platform-indicator skeleton" style="width: 60%; height: 14px; margin-top: 8px;"></div>
+                </div>
+            </div>
+            <div class="movie-card skeleton-card">
+                <div class="card-poster-wrapper skeleton" style="aspect-ratio: 2/3; height: 380px; width: 100%;"></div>
+                <div class="card-info" style="margin-top: 12px;">
+                    <div class="card-title-group">
+                        <div class="skeleton" style="width: 80%; height: 18px; margin-bottom: 8px;"></div>
+                        <div class="skeleton" style="width: 50%; height: 12px;"></div>
+                    </div>
+                    <div class="card-platform-indicator skeleton" style="width: 40%; height: 14px; margin-top: 8px;"></div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Empty State Container -->
+        <section id="empty-state" class="empty-state hidden">
+            <i class="fa-solid fa-film-slash empty-icon"></i>
+            <h4>No Movies Match Filters</h4>
+            <p>Try clearing some filters or searching for different keywords.</p>
+            <button id="reset-filters-btn" class="shimmer-btn text-sm">Reset All Filters</button>
+        </section>
+
+    </main>
+
+    <!-- Slide-out Watchlist Drawer (Shadcn style) -->
+    <div id="watchlist-drawer" class="watchlist-drawer">
+        <div class="drawer-overlay"></div>
+        <div class="drawer-content">
+            <div class="drawer-header">
+                <h3><i class="fa-solid fa-bookmark"></i> My Watchlist</h3>
+                <button class="close-drawer-btn" id="close-drawer-btn" aria-label="Close watchlist"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+            </div>
+            
+            <div id="watchlist-items-container" class="drawer-body">
+                <!-- Watchlist items loaded dynamically -->
+                <div class="empty-watchlist-msg">
+                    <i class="fa-regular fa-folder-open"></i>
+                    <p>Your watchlist is empty.</p>
+                    <span>Click the bookmark icon on any movie card to save it here.</span>
+                </div>
+            </div>
+
+            <div class="drawer-footer">
+                <div class="watchlist-stats">
+                    <span id="watchlist-total-count">0 Movies saved</span>
+                </div>
+                <button id="clear-watchlist-btn" class="text-btn danger-text">Clear All</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Movie Details Popup Modal -->
+    <div id="details-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="close-modal-btn" id="close-modal-btn" title="Close" aria-label="Close movie details"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+            
+            <div class="modal-body" id="modal-content-area">
+                <!-- Dynamically populated by app.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Page Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <i class="fa-solid fa-calendar-days"></i> CineCal
+            </div>
+            <p class="copyright">&copy; 2026 CineCal. Tracking theatrical and OTT streaming releases for Indian cinema.</p>
+            <p class="disclaimer">Release schedules are tentative and subject to change by distributors and OTT networks.</p>
+        </div>
+    </footer>
+
+    <!-- Script Resource -->
+    <script src="app.js?v=2.0.0" defer></script>
+
+    <!-- Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .catch(err => console.warn('SW registration failed:', err));
+            });
+        }
+    </script>
+</body>
+</html>
